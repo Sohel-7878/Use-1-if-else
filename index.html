@@ -1,0 +1,52 @@
+<html>
+	<head>
+		<title>
+			Fail in one sub result fail
+		</title>
+		<style>
+			body {
+				background-image:url('https://t4.ftcdn.net/jpg/03/96/00/75/360_F_396007562_FPXMDvZROZp0Cnnn4hLX2Zs5zBPyQTFV.jpg');
+				background-size: cover;
+			}
+		</style>	
+	</head>
+	<body>
+	
+		<input type="number" placeholder="English" id="input1">
+		<input type="number" placeholder="Hindi" id="input2">
+		<input type="number" placeholder="Physics" id="input3">
+		<input type="number" placeholder="chemistry" id="input4">
+		<input type="number" placeholder="Biology" id="input5">
+		
+		<button type="button" onclick="vt()">
+			Click
+		</button>
+		<div id="d1" style="margin-top:5%; font-size:25px; color:white; font-weight:bold;margin-left:20%">
+			
+		</div>
+		<div id="d2" style="margin-top:5%; font-size:25px; color:white; font-weight:bold;margin-left:20%">
+			
+		</div>
+	</body>
+	<script>
+		function vt() {
+				var a = parseInt (document.getElementById('input1').value);
+				var b = parseInt (document.getElementById('input2').value);
+				var c = parseInt (document.getElementById('input3').value);
+				var d = parseInt (document.getElementById('input4').value);
+				var e = parseInt (document.getElementById('input5').value);
+				
+				var total = a + b + c + d + e ;
+				var result = document.getElementById('d1').innerHTML = total / 500* 100;
+					
+				if (a < 35 || b < 35  || c < 35 || d < 35 || e < 35) {
+					document.getElementById('d2').innerHTML = 'fail';
+				}
+				else {
+					document.getElementById('d2').innerHTML = "pass";
+				}				
+		
+		}
+	</script>
+</html>	
+		
